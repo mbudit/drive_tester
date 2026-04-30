@@ -1,0 +1,2 @@
+pyserial>=3.5
+folium>=0.14.0
